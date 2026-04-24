@@ -1,0 +1,25 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.blizzard.com/wow/ui/ ..\FrameXML\UI.xsd">
+
+    <!--
+        Modules – Tier 4
+        Module.lua MUST load before any concrete module because it defines the
+        base Module class that every sub-module extends.
+
+        Each concrete module lives in its own sub-folder and is wired in via
+        an <Include> pointing at that folder's manifest.  To add a new module:
+          1. Create  Modules\MyModule\  with at least MyModule.lua
+          2. Add     Modules\MyModule\MyModule.xml  listing its files
+          3. Add an  <Include file="MyModule\MyModule.xml"/>  line below
+    -->
+
+    <Script file="Module.lua"/>
+
+    <Include file="UnitFrames\UnitFrames.xml"/>
+    <Include file="Nameplates\Nameplates.xml"/>
+    <Include file="ActionBars\ActionBars.xml"/>
+    <Include file="Minimap\Minimap.xml"/>
+    <Include file="CastBar\CastBar.xml"/>
+
+</Ui>

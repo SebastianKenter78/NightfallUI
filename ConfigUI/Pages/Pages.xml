@@ -1,0 +1,19 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.blizzard.com/wow/ui/ ..\..\FrameXML\UI.xsd">
+
+    <!--
+        ConfigUI Pages
+        Each page file registers itself with nUI.ConfigUI on load, so the order
+        here controls only the order pages appear in the sidebar list.
+        To add a settings page for a new module:
+          1. Create  ConfigUI\Pages\MyModule.lua
+          2. Add a   <Script file="MyModule.lua"/>  line below
+    -->
+
+    <Script file="General.lua"/>
+    <Script file="UnitFrames.lua"/>
+    <Script file="Nameplates.lua"/>
+    <Script file="ActionBars.lua"/>
+
+</Ui>

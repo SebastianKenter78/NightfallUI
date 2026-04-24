@@ -1,0 +1,17 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.blizzard.com/wow/ui/ ..\FrameXML\UI.xsd">
+
+    <!--
+        Config – Tier 1
+        Load order:
+          1. Defaults.lua  – pure data table; no nUI dependencies beyond the namespace
+          2. Config.lua    – reads Defaults; wires SavedVariables on ADDON_LOADED
+          3. Migration.lua – schema upgrades; runs after Config initialises
+    -->
+
+    <Script file="Defaults.lua"/>
+    <Script file="Config.lua"/>
+    <Script file="Migration.lua"/>
+
+</Ui>

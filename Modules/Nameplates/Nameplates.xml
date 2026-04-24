@@ -1,0 +1,13 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.blizzard.com/wow/ui/ ..\..\..\FrameXML\UI.xsd">
+
+    <!--
+        Module: Nameplates
+        Nameplates are pooled; the pool is created in Nameplates.lua.
+        Add sub-files here for aura scanning, threat colouring, etc.
+    -->
+
+    <Script file="Nameplates.lua"/>
+
+</Ui>

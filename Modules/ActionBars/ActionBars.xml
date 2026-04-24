@@ -1,0 +1,13 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.blizzard.com/wow/ui/ ..\..\..\FrameXML\UI.xsd">
+
+    <!--
+        Module: ActionBars
+        Action bars use SecureHandlerStateTemplate for in-combat visibility
+        changes.  See ActionBars.lua for the secure attribute strategy.
+    -->
+
+    <Script file="ActionBars.lua"/>
+
+</Ui>

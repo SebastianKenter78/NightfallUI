@@ -1,0 +1,19 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.blizzard.com/wow/ui/ ..\FrameXML\UI.xsd">
+
+    <!--
+        ConfigUI – Tier 5
+        Load order:
+          1. ConfigUI.lua  – main panel frame, page router, slash command
+          2. Controls.lua  – reusable setting widgets (slider, checkbox, dropdown …)
+          3. Pages\        – individual setting pages; each registers itself with
+                             the ConfigUI page router on load
+    -->
+
+    <Script file="ConfigUI.lua"/>
+    <Script file="Controls.lua"/>
+
+    <Include file="Pages\Pages.xml"/>
+
+</Ui>

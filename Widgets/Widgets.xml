@@ -1,0 +1,21 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.blizzard.com/wow/ui/ ..\FrameXML\UI.xsd">
+
+    <!--
+        Widgets – Tier 3
+        Load order:
+          1. Widget.lua    – base widget class; all others extend it
+          2. StatusBar.lua – themed health/power/cast bars
+          3. Icon.lua      – spell/item icon with cooldown overlay
+          4. Text.lua      – themed font string wrapper
+          5. Button.lua    – clickable frame with hover/pressed states
+    -->
+
+    <Script file="Widget.lua"/>
+    <Script file="StatusBar.lua"/>
+    <Script file="Icon.lua"/>
+    <Script file="Text.lua"/>
+    <Script file="Button.lua"/>
+
+</Ui>

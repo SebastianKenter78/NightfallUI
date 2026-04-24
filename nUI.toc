@@ -1,0 +1,33 @@
+## Interface: 120000
+## Title: nUI
+## Notes: Complete UI overhaul for World of Warcraft — Midnight (12.0.0+)
+## Author: Sebastian Kenter
+## Version: 1.0.0
+## IconTexture: Interface\AddOns\nUI\Media\Textures\icon
+
+## SavedVariables: nUI_Config
+## SavedVariablesPerCharacter: nUI_CharConfig
+
+## X-Website: https://github.com/skenter/nUI
+## X-License: All Rights Reserved
+## X-Credits: Sebastian Kenter
+
+# ──────────────────────────────────────────────────────────────────────────────
+# The TOC lists only the top-level XML manifest for each tier.
+# Each manifest owns its folder's file list and includes child manifests in
+# the correct order.  To add a file, edit the manifest nearest to it —
+# never add paths directly here.
+#
+# Tier 0  Core      – namespace, OOP, event bus, pooling, factory registry
+# Tier 1  Config    – saved-variable persistence and defaults
+# Tier 2  Theme     – colours, fonts, textures
+# Tier 3  Widgets   – reusable frame primitives
+# Tier 4  Modules   – gameplay UI modules (each module has its own sub-manifest)
+# Tier 5  ConfigUI  – settings panel (depends on all tiers above)
+# ──────────────────────────────────────────────────────────────────────────────
+Core\Core.xml
+Config\Config.xml
+Theme\Theme.xml
+Widgets\Widgets.xml
+Modules\Modules.xml
+ConfigUI\ConfigUI.xml
